@@ -53,12 +53,10 @@ houseprice-prediction/
 
 | Model | RMSE | R² Score |
 |-------|---------|-------------|
-| Linear Regression | ... | ... |
-| Random Forest | ... | ... |
-| Gradient Boosting | ... | ... |
-| **XGBoost (Best)** | **Lowest RMSE** | **Highest R²** |
 
-👉 Replace values with your actual scores.
+| **XGBoost (Best)** | 25105.256 | 0.918 |
+
+
 
 ---
 
